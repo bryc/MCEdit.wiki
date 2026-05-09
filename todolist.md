@@ -10,6 +10,10 @@ There are multiple different save file formats on archives like GameFAQs, often 
 
 Rather than rely on Windows-only external tools, It would be ideal to support these formats directly if they contain a complete copy of the common data.
 
+## Individual save viewer / extractor
+
+In some cases we may only want one file within the save folder. Worth considering.
+
 ## Support PS2 memory card dump format directly
 
 By default, PCSX2 does support a complete 8 MB memory card image file. Most hardware backup methods however tend to operate on individual saves instead. 
